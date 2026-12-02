@@ -1,2 +1,2 @@
-# -yber-Surfer
+# Cyber-Surfer
 Cyber Surfer endless game
